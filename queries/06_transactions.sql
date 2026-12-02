@@ -1,0 +1,19 @@
+USE EmployeeDB;
+SELECT * FROM Employee;
+START TRANSACTION;
+UPDATE Employee
+SET Salary = 50000
+WHERE EmployeeID = 101;
+SELECT * FROM Employee
+WHERE EmployeeID = 101;
+COMMIT;
+START TRANSACTION;
+UPDATE Employee
+SET Salary = 70000
+WHERE EmployeeID = 102;
+SELECT * FROM Employee
+WHERE EmployeeID = 102;
+ROLLBACK;
+SELECT * FROM Employee
+WHERE EmployeeID = 102;
+SELECT * FROM Employee
