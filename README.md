@@ -1,4 +1,4 @@
-# SQL Practice Assessment – 3
+# SQL Practice Assessment 
 
 ## Student Details
 
